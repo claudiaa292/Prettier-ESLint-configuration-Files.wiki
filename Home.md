@@ -1,4 +1,4 @@
- In order to have a common style code for all your projects, in Visual Studio Code we can use extensions: ESLint and Prettier with their own configuration files :
+ In order to have a common style code for all your projects, in Visual Studio Code you can use extensions: ESLint and Prettier with their own configuration files :
 
 .prettierrc
   with .prettierignore
